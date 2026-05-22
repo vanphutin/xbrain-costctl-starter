@@ -1,0 +1,7 @@
+S3 all - 5 found:
+------------------------------------------------------------------------------
+  cf-templates-1tkvalxgxcakb-us-west-2     bucket          active          
+  group15-lambda-function                  bucket          active          
+  myproduct-kb-231086608626                bucket          active          aws:cloudformation:stack-id=arn:aws:cloudformation:us-west-2:231086608626:stack/rag-w-bedrock-kb/67d390f0-537a-11f1-9fb4-066f4fe2b61d, aws:cloudformation:stack-name=rag-w-bedrock-kb, aws:cloudformation:logical-id=S3Bucket
+  user-upload-image-bucket-231086608626    bucket          active          aws:cloudformation:stack-name=w6-prod-04-storage-secrets, Owner= pvkhanhtruong1810@gmail.com, aws:cloudformation:stack-id=arn:aws:cloudformation:us-west-2:231086608626:stack/w6-prod-04-storage-secrets/b1609970-5479-11f1-b620-0a6dde023069, CostCenter=G15, Environment=dev, aws:cloudformation:logical-id=UserUploadImageBucket, Application=BuildForce, Name=user-upload-image-bucket-231086608626
+  w6-agent-knowledge-base-231086608626-us-west-2 bucket          active          aws:cloudformation:stack-name=W6-vpc2-knowledge-base, aws:cloudformation:logical-id=KnowledgeBaseBucket, aws:cloudformation:stack-id=arn:aws:cloudformation:us-west-2:231086608626:stack/W6-vpc2-knowledge-base/f4577ca0-54a4-11f1-ae50-067909ce2b59, Name=W6-agent-kb-bucket
